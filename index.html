@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JVimports</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+  <body>
+    <header class="topo">
+      <h1 class="toptittle">JVimports</h1>
+    </header>
+
+    <div class="main-container">
+      <div class="coluna-esquerda">
+        <div class="sobre1">
+          <div class="sobre">
+            <h2>Loja de Produtos importados vindos da china</h2>
+          </div>
+          <section class="textosobre">
+            <p>
+              Construímos uma história de sucesso que já soma uma década de
+              dedicação e inovação. Esse compromisso nos levou a conquistar o
+              reconhecimento nacional, conectando nossa paixão pelo que fazemos
+              a milhares de clientes em todo o país.
+            </p>
+          </section>
+        </div>
+
+        <div class="forms1">
+          <h2>Dados para envio</h2>
+          <section class="forms">
+            <form id="form-envio" action="forms" method="post">
+              <div>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required />
+              </div>
+              <div>
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+              <div>
+                <label for="endereco">Endereço:</label>
+                <input type="text" id="endereco" name="endereco" required />
+              </div>
+              <button id="btn-enviar" type="submit">Enviar</button>
+              <p id="status-form" role="status" aria-live="polite"></p>
+            </form>
+          </section>
+        </div>
+
+        <section class="clientes-confianca" aria-labelledby="titulo-clientes">
+          <h2 id="titulo-clientes">Quem já confia em nós</h2>
+          <div id="lista-clientes" aria-live="polite"></div>
+        </section>
+      </div>
+
+      <div class="coluna-produtos">
+        <h2>Produtos em Oferta com Até 70% de Desconto</h2>
+
+        <div class="container-grid-produtos">
+          <div class="card-produto">
+            <h3>Monitor LG 100hz 1080p</h3>
+            <img
+              src="images/monitor.jpg"
+              alt="Monitor LG 100hz 1080p"
+              class="img-produto"
+            />
+            <p> 50% OFF De <del>R$ 500</del> por R$ 250!</p>
+
+          </div>
+
+          <div class="card-produto">
+            <h3>Placa de Video 3060 8gb</h3>
+            <img
+              src="images/placa de video.jpg"
+              alt="Placa de Vídeo RTX 3060 8gb"
+              class="img-produto"
+            />
+            <p> 20% OFF De <del>R$ 2000</del> por R$ 1800!</p>
+          </div>
+
+          <div class="card-produto">
+            <h3>Processador Intel I7-14700K</h3>
+            <img
+              src="images/i7.jpg"
+              alt="Processador Intel I7-14700K"
+              class="img-produto"
+            />
+            <p> 50% OFF De <del>R$ 4.400,00</del> por R$ 2.200,00!</p>
+          </div>
+
+          <div class="card-produto">
+            <h3>Nike Dunk Cinza Feminino</h3>
+            <img
+              src="images/dunk.jpg"
+              alt="Nike Dunk Cinza Feminino"
+              class="img-produto"
+            />
+            <p> 20% OFF De <del>R$ 450,00</del> por R$ 420,00!</p>
+          </div>
+
+          <div class="card-produto">
+            <h3>Nike SB Dunk Low Pro B Verde Masculino</h3>
+            <img
+              src="images/lowpro.jpg"
+              alt="Nike SB Dunk Low Pro B Verde Masculino"
+              class="img-produto"
+            />
+            <p> 20% OFF De <del>R$ 450,00</del> por R$ 420,00!</p>
+          </div>
+
+          <div class="card-produto">
+            <h3>Samsung Smart TV 65" Crystal UHD 4K</h3>
+            <img
+              src="images/tv.jpg"
+              alt="Samsung Smart TV 65 Crystal UHD 4K"
+              class="img-produto"
+            />
+            <p> 20% OFF De <del>R$ 2900,00</del> por R$ 2200,00!</p>
+          </div>
+
+          <div class="card-produto">
+            <h3>iPhone 15 Pro Max Apple 256GB</h3>
+            <img
+              src="images/phoen.jpg"
+              alt="iPhone 15 Pro Max Apple 256GB"
+              class="img-produto"
+            />
+            <p> 50% OFF De <del>R$ 6.200,00</del> por R$ 3.100,00!</p>
+          </div>
+
+          <div class="card-produto">
+            <h3>Placa de Video 3060 12gb</h3>
+            <img
+              src="images/placa de video.jpg"
+              alt="Placa de Vídeo RTX 3060 12gb"
+              class="img-produto"
+            />
+            <p> 30% OFF De <del>R$ 3.000,00</del> por R$ 2.100,00!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="coluna-produtos">
+        <h2>Nossos Produtos</h2>
+
+        <div class="container-grid-produtos">
+          <div class="card-produto">
+            <h3>Monitor LG 100hz 1080p</h3>
+            <img
+              src="images/monitor.jpg"
+              alt="Monitor LG 100hz 1080p"
+              class="img-produto"
+            />
+            <p>R$ 500,00</p>
+          </div>
+
+          <div class="card-produto">
+            <h3>Placa de Video 3060 8gb</h3>
+            <img
+              src="images/placa de video.jpg"
+              alt="Placa de Vídeo RTX 3060 8gb"
+              class="img-produto"
+            />
+            <p>R$ 2000,00</p>
+          </div>
+
+          <div class="card-produto">
+            <h3>Processador Intel I7-14700K</h3>
+            <img
+              src="images/i7.jpg"
+              alt="Processador Intel I7-14700K"
+              class="img-produto"
+            />
+            <p>R$ 4.400,00</p>
+          </div>
+
+          <div class="card-produto">
+            <h3>Nike Dunk Cinza Feminino</h3>
+            <img
+              src="images/dunk.jpg"
+              alt="Nike Dunk Cinza Feminino"
+              class="img-produto"
+            />
+            <p>30% OFF R$ 450,00</p>
+          </div>
+
+          <div class="card-produto">
+            <h3>Nike SB Dunk Low Pro B Verde Masculino</h3>
+            <img
+              src="images/lowpro.jpg"
+              alt="Nike SB Dunk Low Pro B Verde Masculino"
+              class="img-produto"
+            />
+            <p>30% OFF R$ 650,00</p>
+          </div>
+
+          <div class="card-produto">
+            <h3>Samsung Smart TV 65" Crystal UHD 4K</h3>
+            <img
+              src="images/tv.jpg"
+              alt="Samsung Smart TV 65 Crystal UHD 4K"
+              class="img-produto"
+            />
+            <p>R$ 2900,00</p>
+          </div>
+
+          <div class="card-produto">
+            <h3>iPhone 15 Pro Max Apple 256GB</h3>
+            <img
+              src="images/phoen.jpg"
+              alt="iPhone 15 Pro Max Apple 256GB"
+              class="img-produto"
+            />
+            <p>R$ 6.200,00</p>
+          </div>
+
+          <div class="card-produto">
+            <h3>Placa de Video 3060 12gb</h3>
+            <img
+              src="images/placa de video.jpg"
+              alt="Placa de Vídeo RTX 3060 12gb"
+              class="img-produto"
+            />
+            <p>R$ 3000,00</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    
+
+    <footer class="direito">
+      <p>
+        Condições de Uso Notificação de Privacidade Cookies Anúncios Baseados em
+        Interesses © 2016-2026 jvimports, Inc. ou suas afiliadas
+      </p>
+    </footer>
+
+    <script type="module" src="javascript.js"></script>
+  </body>
+</html>
